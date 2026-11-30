@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Submit a recipe | Recipe Box</title>
+  <link rel="stylesheet" href="css/main.css">
+  <script src="js/form.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">Recipe Box</a>
+      <nav class="nav" aria-label="Main">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Recipes</a></li>
+          <li><a class="nav__link nav__link--current" href="submit.html" aria-current="page">Submit a recipe</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container page" tabindex="-1">
+    <div class="form">
+      <h1>Submit a recipe</h1>
+      <p>Share a family favourite with other cooks. Fields marked &ldquo;(required)&rdquo; must be filled in.</p>
+
+      <form action="#" data-recipe-form>
+        <h2>Your details</h2>
+        <div class="form__row">
+          <div class="form__field">
+            <label class="form__label" for="name">Your name <span class="form__req">(required)</span></label>
+            <input class="form__control" id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="form__field">
+            <label class="form__label" for="email">Email address <span class="form__req">(required)</span></label>
+            <input class="form__control" id="email" name="email" type="email" autocomplete="email" aria-describedby="email-hint" required>
+            <p class="form__hint" id="email-hint">Only used to confirm your recipe.</p>
+          </div>
+        </div>
+
+        <h2>The recipe</h2>
+        <div class="form__field">
+          <label class="form__label" for="title">Recipe title <span class="form__req">(required)</span></label>
+          <input class="form__control" id="title" name="title" type="text" required>
+        </div>
+        <div class="form__field">
+          <label class="form__label" for="category">Category</label>
+          <select class="form__control" id="category" name="category">
+            <option value="">Choose a category</option>
+            <option value="mains">Mains</option>
+            <option value="soups">Soups</option>
+            <option value="desserts">Desserts</option>
+          </select>
+        </div>
+        <fieldset class="form__group">
+          <legend class="form__legend">Difficulty</legend>
+          <div class="form__choices">
+            <label class="form__choice"><input class="form__check" type="radio" name="difficulty" value="easy"> Easy</label>
+            <label class="form__choice"><input class="form__check" type="radio" name="difficulty" value="medium"> Medium</label>
+            <label class="form__choice"><input class="form__check" type="radio" name="difficulty" value="hard"> Hard</label>
+          </div>
+        </fieldset>
+        <div class="form__field">
+          <label class="form__label" for="servings">Servings</label>
+          <input class="form__control" id="servings" name="servings" type="number" inputmode="numeric" min="1" max="50">
+        </div>
+        <div class="form__field">
+          <label class="form__label" for="ingredients">Ingredients <span class="form__req">(required)</span></label>
+          <textarea class="form__control" id="ingredients" name="ingredients" rows="6" aria-describedby="ingredients-hint" required></textarea>
+          <p class="form__hint" id="ingredients-hint">One ingredient per line.</p>
+        </div>
+        <div class="form__field">
+          <label class="form__choice"><input class="form__check" type="checkbox" name="newsletter"> Send me the newsletter</label>
+        </div>
+        <button class="btn" type="submit">Submit recipe</button>
+        <p class="form__status" id="form-status" role="status"></p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Recipe Box</p>
+    </div>
+  </footer>
+</body>
+</html>
