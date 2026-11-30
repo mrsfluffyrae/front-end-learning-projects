@@ -1,0 +1,107 @@
+:root {
+  --color-bg: #fffaf4;
+  --color-surface: #ffffff;
+  --color-hover: #f5e7d9;
+  --color-text: #2a1f17;
+  --color-text-muted: #5c4d41;
+  --color-link: #8f3418;
+  --color-accent: #9c3b1b;
+  --color-accent-contrast: #ffffff;
+  --color-border: #d9c8b8;
+  --color-focus: #1c5fb8;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2rem;
+  --space-6: 3rem;
+
+  --font-body: "Iowan Old Style", Georgia, "Times New Roman", serif;
+  --font-heading: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 1.563rem;
+  --font-size-2xl: 1.953rem;
+  --font-size-3xl: clamp(1.75rem, 1.2rem + 2.5vw, 2.441rem);
+  --line-height-body: 1.6;
+  --line-height-heading: 1.2;
+
+  --radius: 0.5rem;
+  --measure: 65ch;
+  --page-width: 64rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #1b1511;
+    --color-surface: #261e18;
+    --color-hover: #382c22;
+    --color-text: #f3e9df;
+    --color-text-muted: #cdbfb2;
+    --color-link: #f0a77f;
+    --color-accent: #f0a77f;
+    --color-accent-contrast: #1b1511;
+    --color-border: #4a3b2f;
+    --color-focus: #8ab8f5;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-body);
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 var(--space-3);
+  font-family: var(--font-heading);
+  line-height: var(--line-height-heading);
+}
+
+h1 {
+  font-size: var(--font-size-3xl);
+}
+
+h2 {
+  font-size: var(--font-size-2xl);
+}
+
+h3 {
+  font-size: var(--font-size-xl);
+}
+
+p {
+  margin: 0 0 var(--space-3);
+}
+
+a {
+  color: var(--color-link);
+  text-underline-offset: 0.15em;
+}
+
+a:hover {
+  text-decoration-thickness: 0.15em;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
